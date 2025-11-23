@@ -1,0 +1,116 @@
+{
+	"info": {
+		"_postman_id": "964906d3-5911-48fb-8ff7-94222f1884ab",
+		"name": "InsuredMine APIs",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47987971",
+		"_collection_link": "https://johnsena098rock-4137667.postman.co/workspace/Syed's-Workspace~68bbd9f3-bd11-4abd-8f43-10bf21680968/collection/47987971-964906d3-5911-48fb-8ff7-94222f1884ab?action=share&source=collection_link&creator=47987971"
+	},
+	"item": [
+		{
+			"name": "CSV upload API",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/C:/Users/SYED/Downloads/data-sheet - Node js Assesment (2) (1).csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/upload",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"upload"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Search API",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/search?username=Delphine Beaudin",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"search"
+					],
+					"query": [
+						{
+							"key": "username",
+							"value": "Delphine Beaudin"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Aggregate API",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/aggregate",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"aggregate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Schedule Message API",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"message\": \"Test scheduled message from Tamzeed\",\r\n  \"day\": \"2025-11-23\",\r\n  \"time\": \"8:00\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/schedule-message",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"schedule-message"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

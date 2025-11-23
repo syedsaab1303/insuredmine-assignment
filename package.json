@@ -1,0 +1,44 @@
+{
+  "name": "insuredmine-assignment",
+  "version": "1.0.0",
+  "description": "Node.js backend assessment for InsuredMine - Insurance data management with CSV upload, policy search, and aggregation APIs",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "test": "echo \"Error: no test specified\" && exit 1",
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "worker-threads",
+    "csv-upload",
+    "insurance"
+  ],
+  "author": "Syed Tamzeed Ali",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0",
+    "multer": "^2.0.2",
+    "node-schedule": "^2.1.1",
+    "os-utils": "^0.0.14",
+    "winston": "^3.18.3",
+    "winston-daily-rotate-file": "^5.0.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "supertest": "^7.1.4"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=11.0.0"
+  }
+}
